@@ -1,0 +1,1788 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>Ora2Pg - Database Migration Report</title>
+  <meta HTTP-EQUIV="Generator" CONTENT="Ora2Pg v25.0">
+  <meta HTTP-EQUIV="Date" CONTENT="Wed Dec  9 15:43:35 2026">
+  <style>
+body {
+        margin: 30px 0;
+        padding: 0;
+        background: #EFEFEF;
+        font-size: 12px;
+        color: #1e1e1e;
+}
+
+h1 {
+        margin-bottom: 20px;
+        border-bottom: 1px solid #DFDFDF;
+        font-size: 22px;
+        padding: 0px;
+        padding-bottom: 5px;
+        font-weight: bold;
+        color: #0094C7;
+}
+
+h2 {
+        margin-bottom: 10px;
+        font-size: 18px;
+        padding: 0px;
+        padding-bottom: 5px;
+        font-weight: bold;
+        color: #0094C7;
+}
+
+#header table {
+        padding: 0 5px 0 5px;
+        border: 1px solid #DBDBDB;
+        margin-bottom: 20px;
+        margin-left: 30px;
+}
+
+#header th {
+        padding: 0 5px 0 5px;
+        text-decoration: none;
+        font-size: 16px;
+        color: #EC5800;
+}
+
+#content table {
+        padding: 0 5px 0 5px;
+        border: 1px solid #DBDBDB;
+        margin-bottom: 20px;
+        margin-left: 10px;
+        margin-right: 10px;
+}
+#content td {
+        padding: 0 5px 0 5px;
+        border-bottom: 1px solid #888888;
+        margin-bottom: 20px;
+        text-align: left;
+        vertical-align: top;
+}
+
+#content th {
+        border-bottom: 1px solid #BBBBBB;
+        padding: 0 5px 0 5px;
+        text-decoration: none;
+        font-size: 16px;
+        color: #EC5800;
+}
+
+.object_name {
+        font-weight: bold;
+        color: #0094C7;
+        text-align: left;
+        white-space: pre;
+}
+
+.detail {
+        white-space: pre;
+}
+
+#footer {
+        margin-right: 10px;
+        text-align: right;
+}
+
+#footer a {
+        color: #EC5800;
+}
+
+#footer a:hover {
+        text-decoration: none;
+}
+  </style>
+</head>
+<body>
+<div id="header">
+<h1>Ora2Pg - Database Migration Report</h1>
+<table>
+<tr><th>Version</th><td>Oracle Database 19c Standard Edition 2 Release 19.0.0.0.0</td></tr>
+<tr><th>Schema</th><td>CHOPS_WEB</td></tr>
+<tr><th>Size</th><td>15689.50 MB</td></tr>
+</table>
+</div>
+<div id="content">
+<table>
+<tr><th>Object</th><th>Number</th><th>Invalid</th><th>Estimated cost</th><th>Comments</th><th>Details</th></tr>
+<tr><td class="object_name">DATABASE LINK</td><td style="text-align: center;">15</td><td style="text-align: center;">0</td><td style="text-align: center;">45.00</td><td>Database links will be exported as SQL/MED PostgreSQL's Foreign Data Wrapper (FDW) extensions using oracle_fdw.</td><td class="detail"></td></tr>
+<tr><td class="object_name">FUNCTION</td><td style="text-align: center;">33</td><td style="text-align: center;">1</td><td style="text-align: center;">329.90</td><td>Total size of function code: 106961 bytes.</td><td class="detail"><details><summary>See details</summary>next_billing_date: 3<br>fn_get_voy_days_for_period: 8.7<br>cms_incrementwithrollover4: 3<br>fn_get_prev_voyage: 7.7<br>cms_incrementidwithrollover7: 3<br>curr_billing_period_date: 3.3<br>fn_get_vr_voy_end_date: 22.9<br>fn_arrdatetime: 7.8<br>prev_period_end_date: 3.6<br>fn_billedamt: 81.5<br>fn_get_noon_val_name: 3<br>fn_splitval: 4.2<br>fn_get_noon_val: 3<br>fn_get_vr_voy_start_date: 21.7<br>calc_prorate_value: 3.1<br>fn_voyage_revenue_days: 3<br>fn_periodic_allocation_check: 3<br>fn_get_offhire_days_fix_period: 8.7<br>fn_get_offhire_days_for_period: 8.7<br>date_in_curr_billing_period: 3<br>fn_check_voyactqty: 3<br>fn_get_voy_end_date: 7.7<br>calc_charterhire: 6<br>fn_upd_voyageamt: 37.9<br>calc_in_port_consumption: 3<br>fn_challocation_revenue_days: 4<br>fn_allocation_revenue_days: 3<br>prev_period_start_date: 3.6<br>fn_get_fixture_list: 10.1<br>fn_get_vr_rev_amount: 3<br>calc_prorate: 3<br>fn_get_voy_start_date: 7.7<br></details></td></tr>
+<tr><td class="object_name">GLOBAL TEMPORARY TABLE</td><td style="text-align: center;">47</td><td style="text-align: center;">0</td><td style="text-align: center;">168.00</td><td>Global temporary table are not supported by PostgreSQL and will not be exported. You will have to rewrite some application code to match the PostgreSQL temporary table behavior.</td><td class="detail"><details><summary>See details</summary>ac_accrual_voyages_gltemp<br>ac_accrual_voyages_temp<br>ar_agingreport<br>ar_tmp_companies<br>ar_tmp_inv<br>ar_tmp_invoices_list<br>ar_tmp_result<br>cms_ccfrontier7<br>cms_frontier7<br>cms_rootfrontier7<br>port_expense_global<br>temp_ac_bunker_report<br>temp_ac_port_report<br>temp_ac_revenue_report<br>temp_ac_voyexp_report<br>tmp_ac_gl_entries_rpt1<br>tmp_ac_gl_entries_rpt2<br>tmp_ar_items_to_be_invoiced<br>tmp_company<br>tmp_forecast_ships_list<br>tmp_ics_oracle_sums<br>tmp_ics_oracle_transacations<br>tmp_inv<br>tmp_invoice_basis_jreport<br>tmp_invoice_lineitems_jreport<br>tmp_invoice_lines_jreport<br>tmp_invoice_ports_jreport<br>tmp_invoice_report<br>tmp_invoice_status_history<br>tmp_invoice_sub_report<br>tmp_ma_noon_adnl_details<br>tmp_ma_noon_pos_tabs<br>tmp_mthly_apportioned_earning<br>tmp_op_noon_adnl_details<br>tmp_op_vessel_oth_performance<br>tmp_tc_voyage_list<br>tmp_vr_earnings<br>va_net_days<br>va_offhire_days_tmp<br>va_open_days_tmp<br>vr_accrual_entries_temp<br>vr_voyage_tce_temp<br>vr_voy_rev_ac_gl_dtls_temp<br>vr_voy_rev_demm_temp<br>vr_voy_rev_freight_temp<br>vr_voy_rev_gl_acct_list_temp<br>vr_voy_rev_lght_temp<br></details></td></tr>
+<tr><td class="object_name">INDEX</td><td style="text-align: center;">497</td><td style="text-align: center;">0</td><td style="text-align: center;">92.60</td><td>429 index(es) are concerned by the export, others are automatically generated and will do so on PostgreSQL. Bitmap will be exported as btree_gin index(es). Domain index are exported as b-tree but commented to be edited to mainly use FTS. Cluster, bitmap join and IOT indexes will not be exported at all. Reverse indexes are not exported too, you may use a trigram-based index (see pg_trgm) or a reverse() function based index and search. Use 'varchar_pattern_ops', 'text_pattern_ops' or 'bpchar_pattern_ops' operators in your indexes to improve search with the LIKE operator respectively into varchar, text or char columns.</td><td class="detail"><details><summary>See details</summary>429 b-tree index(es)<br></details></td></tr>
+<tr><td class="object_name">JOB</td><td style="text-align: center;">18</td><td style="text-align: center;">0</td><td style="text-align: center;">36.00</td><td>Job are not exported. You may set external cron job with them.</td><td class="detail"></td></tr>
+<tr><td class="object_name">MATERIALIZED VIEW</td><td style="text-align: center;">4</td><td style="text-align: center;">1</td><td style="text-align: center;">9.00</td><td>All materialized view will be exported as snapshot materialized views, they are only updated when fully refreshed.</td><td class="detail"></td></tr>
+<tr><td class="object_name">PACKAGE BODY</td><td style="text-align: center;">6</td><td style="text-align: center;">1</td><td style="text-align: center;">510.30</td><td>Total size of package code: 266204 bytes. Number of procedures and functions found inside those packages: 77.</td><td class="detail"><details><summary>See details</summary>pro_claim_balances_p.pro_claim_balances_v1: 4.6<br>pro_claim_transactions.pro_claim_transactions_v1: 4.6<br>tap_chops_pkg.fn_get_chops_invoice_table: 3<br>tap_chops_pkg.fn_get_company_id: 3<br>tap_chops_pkg.fn_get_currency_rate: 3.4<br>tap_chops_pkg.fn_get_invoice_id: 3.3<br>tap_chops_pkg.fn_get_proc_name: 3<br>tap_chops_pkg.fn_get_token: 3<br>tap_chops_pkg.fn_validate_currency_code: 3.4<br>tap_chops_pkg.fn_validate_inv_type_id: 3<br>tap_chops_pkg.fn_validate_invoice_no: 8.7<br>tap_chops_pkg.fn_validate_key_position: 4.2<br>tap_chops_pkg.fn_validate_ship_id: 3.6<br>tap_chops_pkg.fn_validate_supplier_id: 3.7<br>tap_chops_pkg.fn_validate_voyage_no: 4<br>tap_chops_pkg.prc_append_error_message: 3.3<br>tap_chops_pkg.prc_broker_comm_invoice: 3.3<br>tap_chops_pkg.prc_bunker_pur_invoice: 3.3<br>tap_chops_pkg.prc_charter_hire_invoice: 3.3<br>tap_chops_pkg.prc_initialize: 4<br>tap_chops_pkg.prc_opa_invoice: 3.3<br>tap_chops_pkg.prc_port_advance_invoice: 3.3<br>tap_chops_pkg.prc_port_expense_invoice: 3.3<br>tap_chops_pkg.prc_send_html_mail_inv_dtls: 20.6<br>tap_chops_pkg.prc_send_mail_inv_dtls: 40.5<br>tap_chops_pkg.prc_tap_chops_inbound: 8.3<br>tap_chops_pkg.prc_tap_chops_outbound: 4<br>tap_chops_pkg.prc_update_send_mail_inv_dtls: 4<br>tap_chops_pkg.prc_validate_invoice_record: 16.6<br>tap_chops_pkg.prc_voy_expense_invoice: 3.3<br>va_bunker_accrual_pkg.create_bunker_accrual_data: 11.1<br>va_bunker_accrual_pkg.get_last_leg_information: 3.3<br>va_bunker_accrual_pkg.whether_ballast_or_laden: 3<br>voyage_close_pkg.prc_freight_revenue: 4.3<br>voyage_close_pkg.prc_voyage_close: 5<br>voyage_close_pkg.prc_actual_redelivery: 5.5<br>voyage_close_pkg.prc_actual_redelivery_dates: 3.3<br>voyage_close_pkg.prc_bunker_consumption_expense: 9.3<br>voyage_close_pkg.prc_bunker_purchase_invoices: 3.3<br>voyage_close_pkg.prc_laytime_revenue1: 4.3<br>voyage_close_pkg.prc_laytime_revenue2: 3.3<br>voyage_close_pkg.prc_misc_revenue: 4.3<br>voyage_close_pkg.prc_overtime_revenue: 4.3<br>voyage_close_pkg.prc_periodic_revenue: 4.3<br>voyage_close_pkg.prc_port_expense_advances: 3.3<br>voyage_close_pkg.prc_port_expense_disbursements: 3.3<br>voyage_close_pkg.prc_port_expense_estimates: 3.3<br>voyage_close_pkg.prc_port_expense_invoices: 3.3<br>voyage_close_pkg.prc_tc_revenue: 4.3<br>voyage_close_pkg.prc_voy_expense_invoices: 3.3<br>voyage_close_pkg.prc_voyage_close_validation: 4.3<br>voyage_close_pkg.prc_voyage_close_warnings: 4.3<br>voyage_close_pkg.prc_warn_opa: 3.2<br>voyage_close_pkg.prc_warn_othvoyestimates: 3.2<br>voyage_close_pkg.prc_warn_postexp_advance: 3.2<br>voyage_close_pkg.prc_warn_postexp_proforma: 3.2<br>vr_bunker_exp_est_pkg.bunker_expense_estimation: 10.7<br>vr_bunker_exp_est_pkg.calc_consumption_actuals: 9.7<br>vr_bunker_exp_est_pkg.calc_consumption_estimates: 3.9<br>vr_bunker_exp_est_pkg.create_bunker_exp: 3.9<br>vr_bunker_exp_est_pkg.create_bunker_exp_est_data: 11.9<br>vr_bunker_exp_est_pkg.populate_bunkerdetails_tc: 3.9<br>vr_bunker_exp_est_pkg.populate_bunker_exp_comp_voy: 3.9<br>vr_bunker_exp_est_pkg.populate_bunker_exp_posted: 10.9<br>vr_bunker_exp_est_pkg.populate_direct_entries: 8.9<br>vr_bunker_exp_est_pkg.populate_purshases_layers: 5.9<br>vr_bunker_exp_est_pkg.proc_calculate_price: 13.9<br>vr_bunker_exp_est_pkg.proc_calc_fuel_consumption: 7.9<br>vr_bunker_exp_est_pkg.proc_primary_fuel: 3.9<br>vr_bunker_exp_est_pkg.proc_update_consumption: 6.7<br>vr_bunker_exp_est_pkg.set_port_n_idle_consumption: 4.8<br>vr_bunker_exp_est_pkg.set_steaming_consumption: 5.8<br>vr_bunker_exp_est_pkg.update_actual_data_parta: 7.9<br>vr_bunker_exp_est_pkg.update_bunker_fuel_grade_data: 41.2<br>vr_bunker_exp_est_pkg.update_bunker_port_data: 10.9<br>vr_bunker_exp_est_pkg.write_process_exceptions: 3.1<br>vr_bunker_exp_est_pkg.get_last_leg_information: 3.9<br></details></td></tr>
+<tr><td class="object_name">PROCEDURE</td><td style="text-align: center;">133</td><td style="text-align: center;">18</td><td style="text-align: center;">2519.20</td><td>Total size of procedure code: 1646339 bytes.</td><td class="detail"><details><summary>See details</summary>pro_tc_in_voy_exp_estimates: 18.9<br>proc_bunker_report: 56<br>proc_vr_voyage_rev_estimates: 43.7<br>proc_pop_vr_voy_earning_dtls: 18.3<br>port_expense_report: 65.4<br>pro_lightering_by_vessel: 22.1<br>proc_charterhire_ship_period: 10.5<br>lightering_perorder_billing: 48.2<br>pro_current_voyages_tce: 4.8<br>pro_pen_exp_est_report: 7<br>lightering_lumpsum_billing: 32.1<br>pro_mr_positions_info_chops: 8.6<br>proc_voyage_analysis_wrapper: 18.2<br>lightering_perorder_billing_t: 48.2<br>pro_charterer_analysis: 7.1<br>pro_acct_shipwise_income: 8.2<br>pro_tc_in_opa_exp_estimate: 8.7<br>update_calc_itin_bunkers: 15.2<br>proc_voyagehome_dtls: 9.7<br>pro_bunker_purchase_report: 8.2<br>osg_table_row_count_after: 3.3<br>proc_post_allocation: 5.2<br>pro_houstan_profit_projection: 7.7<br>pro_opa_calls_report: 5<br>proc_manage_closed_voy_missing: 6<br>proc_generate_port_expense: 12.7<br>pro_tc_in_charter_hire_exp_est: 5.7<br>pro_broker_analysis: 6.6<br>proc_bunkerlube_accruals: 4<br>pro_acctlist_tcin_report: 7.4<br>pro_steward_report: 17.8<br>lightering_periodic_billing_nc: 73.9<br>pro_kcc_voyage_report: 21.9<br>lightering_periodic_billing: 4.9<br>proc_generate_revenue_accr: 14.8<br>proc_voyage_expense_wrapper: 7.7<br>proc_upd_vr_act_earnings: 12.7<br>pro_period_forecast: 8<br>voyage_revenue_vc_rep: 101.1<br>proc_calc_port_expense: 15.9<br>proc_charterhire_accruals: 4<br>pro_rtk_workboat_sche_report: 10.8<br>proc_va_post_process_incr: 28<br>proc_performance_consumption: 34.7<br>bunkering_data_proc: 5<br>pro_yearly_forecast: 11.2<br>proc_va_grp_earnings: 22.6<br>proc_bunker_expense_wrapper: 10.4<br>pro_ac_gl_entries_rpt: 3.4<br>duplicate_records: 3<br>proc_vr_voyage_exp_estimates: 35.7<br>pro_profit_projection_report: 9.2<br>pro_new_inv_adjustment: 7.6<br>proc_vr_monthly_tce: 52.5<br>pro_rtk_port_cost_report: 17.9<br>offhire_days_calc_svr: 87.4<br>proc_generate_bunker_expense: 11.7<br>proc_vr_port_exp_estimates: 35.7<br>proc_charterhire_accruals_ship: 7.6<br>offhire_days_calculation: 108<br>proc_calc_voyage_expense: 9.7<br>voyage_expense_report_wrapper: 3.5<br>pro_calc_charterhire: 4<br>pro_get_rev_days_for_period: 5.7<br>proc_bunkerexpense_allocation: 7<br>pro_enright_ship_days: 43.4<br>proc_charterhire_allocation: 18<br>proc_check_voyactqty: 3<br>lightering_pervoyage_billing: 21.2<br>change_bill_freq: 21<br>proc_calc_revenue: 35.8<br>pro_acct_port_advanced: 8.2<br>proc_bunker_report_new: 7<br>all_receivable_data: 27.2<br>pro_voyage_analysis: 6.6<br>pro_mr_positions_info: 6.6<br>proc_va_post_process: 13.6<br>proc_generate_voyage_expense: 9.7<br>pro_work_boat_exp_report: 12.8<br>refresh_capacity_days: 7.4<br>del_cascade_proc: 13.3<br>offhire_days_calculation_1: 108<br>open_voy_test: 3<br>pro_claim_exceptionsrpt: 6.2<br>get_in_port_cons: 6.6<br>proc_terminal_info: 6.6<br>pro_on_time_performance: 9<br>port_voyage_expense_rep: 24<br>pro_vessel_contributions: 7.1<br>proc_bunkerexpense_ship_period: 9.2<br>proc_port_expense_wrapper: 6.7<br>pro_voyage_results_v1: 5.8<br>pro_port_register_report: 4.6<br>lightering_periodic_billing_oc: 79.3<br>pro_acct_bunker_consumption: 17.9<br>offhire_days_calculation_temp: 108<br>proc_non_voyage_rev_accruals: 5<br>proc_vr_voyage_tce: 15.4<br>populate_ac_gl_entry_periods: 16.8<br>pro_voyage_results: 6<br>pro_rtk_scac_code_list_report: 21.8<br>port_expense_report_wrapper: 3.5<br>proc_pop_ac_accrual_voyages: 19.4<br>proc_monthend_accrual_wrapper: 5.7<br>pro_tc_offhire_dtls: 16.4<br>va_update_accounting_periods: 11.9<br>migrate_market_fixture_records: 7.6<br>proc_voyage_revenue_wrapper: 8.7<br>proc_calc_revenue_sv: 36.8<br>proc_vr_bunker_exp_estimates: 45.7<br>proc_charterer_status_calc: 67<br>pro_chops_issue_analysis: 7.3<br>proc_calc_tc_revenue: 46.6<br>port_expense_report_28_apr_13: 63.4<br>proc_accrual_wrapper: 4.7<br></details></td></tr>
+<tr><td class="object_name">SEQUENCE</td><td style="text-align: center;">56</td><td style="text-align: center;">0</td><td style="text-align: center;">5.60</td><td>Sequences are fully supported, but all call to sequence_name.NEXTVAL or sequence_name.CURRVAL will be transformed into NEXTVAL('sequence_name') or CURRVAL('sequence_name').</td><td class="detail"></td></tr>
+<tr><td class="object_name">SYNONYM</td><td style="text-align: center;">32</td><td style="text-align: center;">0</td><td style="text-align: center;">3.20</td><td>SYNONYMs will be exported as views. SYNONYMs do not exists with PostgreSQL but a common workaround is to use views or set the PostgreSQL search_path in your session to access object outside the current schema.</td><td class="detail"><details><summary>See details</summary>ap_interface_rejections is a link to osg.ap_interface_rejections@ncfinp.osg.com<br>ap_invoices_interface is a link to osg.ap_invoices_interface@ncfinp.osg.com<br>ap_invoice_lines_interface is a link to osg.ap_invoice_lines_interface@ncfinp.osg.com<br>btfsc_chops_outbound_invoices is a link to xxbtc.btfsc_chops_outbound_invoices@ncfinp.osg.com<br>dw_budget_version is an alias to EXT_SYSTEMS.DW_BUDGET_VERSION<br>fnd_flex_values is a link to osg.fnd_flex_values@ncfinp.osg.com<br>gl_interface is a link to osg.gl_interface@ncfinp.osg.com<br>gl_je_headers is a link to osg.gl_je_headers@ncfinp.osg.com<br>insw_gl_periods is an alias to INSW_OUTBOUND.INSW_GL_PERIODS<br>mr_report_log is an alias to POOL_WEB.MR_REPORT_LOG<br>ncfinp_sysdate is an alias to EXT_SYSTEMS.NCFINP_SYSDATE<br>ois_abs_bank_details is an alias to OIS.OIS_ABS_BANK_DETAILS<br>orcl_ic_rules_vw is an alias to EXT_SYSTEMS.ORCL_IC_RULES_VW<br>osggl_gl_code_combinations is a link to osg.osggl_gl_code_combinations@ncfinp.osg.com<br>osg_gl_acct_hierarchy is an alias to CHOPS_WEB.EXT_SYSTEM<br>osg_gl_cmp_hierarchy is an alias to EXT_SYSTEMS.OSG_GL_CMP_HIERARCHY<br>t95_bunthode is an alias to EXT_SYSTEMS.T95_BUNTHODE<br>t96_bunt is an alias to EXT_SYSTEMS.T96_BUNT<br>t99_detalj is an alias to EXT_SYSTEMS.T99_DETALJ<br>ug_ma_agent is an alias to EXT_SYSTEMS.UG_MA_AGENT<br>ug_ma_broker is an alias to EXT_SYSTEMS.UG_MA_BROKER<br>ug_ma_charterer is an alias to EXT_SYSTEMS.UG_MA_CHARTERER<br>ug_ma_commodity is an alias to EXT_SYSTEMS.UG_MA_COMMODITY<br>ug_ma_exp_group is an alias to EXT_SYSTEMS.UG_MA_EXP_GROUP<br>ug_ma_exp_items is an alias to EXT_SYSTEMS.UG_MA_EXP_ITEMS<br>ug_ma_rev_items is an alias to EXT_SYSTEMS.UG_MA_REV_ITEMS<br>ug_ma_ship is an alias to EXT_SYSTEMS.UG_MA_SHIP<br>ug_ma_supplier is an alias to EXT_SYSTEMS.UG_MA_SUPPLIER<br>ug_txn_header is an alias to EXT_SYSTEMS.UG_TXN_HEADER<br>ug_txn_lines is an alias to EXT_SYSTEMS.UG_TXN_LINES<br>upd_oracle_transactions is an alias to EXT_SYSTEMS.UPD_ORACLE_TRANSACTIONS<br>upd_t99_detalj is an alias to EXT_SYSTEMS.UPD_T99_DETALJ<br></details></td></tr>
+<tr><td class="object_name">TABLE</td><td style="text-align: center;">815</td><td style="text-align: center;">0</td><td style="text-align: center;">81.60</td><td> 1 check constraint(s).
+1 identity column(s).
+ Identity columns are fully supported since PG10.
+</td><td class="detail"><details><summary>See details</summary>Total number of rows: 84219505<br>Top 10 of tables sorted by number of rows:<br>vr_bunker_process_exceptions has 26536571 rows<br>vr_cut_off_earnings has 8773170 rows<br>ac_gl_entry_detail has 3290762 rows<br>op_user_session has 2665927 rows<br>er_ship_daily_blt_weights has 2044874 rows<br>op_terminal_activities has 1928086 rows<br>ac_gl_entry_objects has 1876892 rows<br>er_ship_daily_ct_weights has 1716994 rows<br>ac_accrual_voyages has 1613629 rows<br>vr_cut_off_earnings_comp_2 has 1463373 rows<br>Top 10 of largest tables:<br></details></td></tr>
+<tr><td class="object_name">TRIGGER</td><td style="text-align: center;">15</td><td style="text-align: center;">0</td><td style="text-align: center;">60.00</td><td>Total size of trigger code: 0 bytes.</td><td class="detail"><details><summary>See details</summary>ac_portexp_adv_detls_trgr: 3<br>ac_port_expense_advances_trgr: 3<br>ar_items_authorize_row: 3<br>ar_items_authorize_stat: 3<br>ma_sbu_fleet_setup_cleanup_tr: 3<br>ma_ship_oth_cons_tr: 3<br>ma_users_dup_password: 3<br>ma_users_dup_pwd_aft: 3<br>open_tce_month_year_trg: 3<br>op_portexp_ops_estimates_trgr: 3<br>op_voyexp_ops_estimates_trgr: 3<br>updt_aritms_status_to_offhire: 3<br>updt_ops_estimates_to_offhire: 3<br>va_capacity_days_tr: 3<br>voyage_results_trigger: 3<br></details></td></tr>
+<tr><td class="object_name">TYPE</td><td style="text-align: center;">4</td><td style="text-align: center;">0</td><td style="text-align: center;">2.00</td><td>2 type(s) are concerned by the export, others are not supported. Note that Type inherited and Subtype are converted as table, type inheritance is not supported.</td><td class="detail"><details><summary>See details</summary>1 associative arrays<br>1 nested tables<br>2 type boby<br></details></td></tr>
+<tr><td class="object_name">TYPE BODY</td><td style="text-align: center;">2</td><td style="text-align: center;">0</td><td style="text-align: center;">20.00</td><td>Export of type with member method are not supported, they will not be exported.</td><td class="detail"></td></tr>
+<tr><td class="object_name">VIEW</td><td style="text-align: center;">37</td><td style="text-align: center;">3</td><td style="text-align: center;">41.60</td><td>Views are fully supported but can use specific functions.</td><td class="detail"><details><summary>See details</summary>op_noon_position_details_vw: 2.2<br>op_noon_pos_cons_by_fuelgrd_vw: 1.6<br>va_tc_voyage_list: 1.2<br>va_voyage_beg_end_dates: 1.1<br>va_voyage_list: 1.3<br>va_voy_list: 1.1<br>vr_act_earning_dtls_others: 2.4<br>vr_tc_voyage_list: 1.1<br>vr_vc_voyage_list: 1.2<br>vr_voyage_earning_dtls_jds: 4<br>vw_ac_mnthly_offhire_pcnt: 1.4<br></details></td></tr>
+<tr><th style="text-align: center; border-bottom: 0px; vertical-align: bottom;">Total</th><td style="text-align: center; border-bottom: 0px; vertical-align: bottom;">1714</td><td style="text-align: center; border-bottom: 0px; vertical-align: bottom;">24</td><td style="text-align: center; border-bottom: 0px; vertical-align: bottom;">3924.00</td><td colspan="2" style="border-bottom: 0px; vertical-align: bottom;">3924.00 cost migration units means approximatively 47 person-day(s). The migration unit was set to 5 minute(s)
+</td></tr>
+</table>
+</div>
+<h2>Migration level: C-5</h2>
+
+<ul>
+<li>Migration levels:</li>
+  <ul>
+    <li>A - Migration that might be run automatically</li>
+    <li>B - Migration with code rewrite and a human-days cost up to 5 days</li>
+    <li>C - Migration with code rewrite and a human-days cost above 5 days</li>
+  </ul>
+<li>Technical levels:</li>
+  <ul>
+    <li>1 = trivial: no stored functions and no triggers</li>
+    <li>2 = easy: no stored functions but with triggers, no manual rewriting</li>
+    <li>3 = simple: stored functions and/or triggers, no manual rewriting</li>
+    <li>4 = manual: no stored functions but with triggers or views with code rewriting</li>
+    <li>5 = difficult: stored functions and/or triggers with code rewriting</li>
+  </ul>
+</ul>
+<h2>Details of cost assessment per function</h2>
+<details><summary>Show</summary><ul>
+<li>Function fn_billedamt total estimated cost: 81.5</li>
+<ul>
+<li>CONCAT => 525 (cost: 0.1)</li>
+<li>SIZE => 23</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Function fn_upd_voyageamt total estimated cost: 37.9</li>
+<ul>
+<li>CONCAT => 189 (cost: 0.1)</li>
+<li>SIZE => 13</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Function fn_get_vr_voy_end_date total estimated cost: 22.9</li>
+<ul>
+<li>SIZE => 15</li>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 2 (cost: 1)</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+</ul>
+<li>Function fn_get_vr_voy_start_date total estimated cost: 21.7</li>
+<ul>
+<li>SIZE => 14</li>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SQLCODE => 2 (cost: 1)</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+</ul>
+<li>Function fn_get_fixture_list total estimated cost: 10.1</li>
+<ul>
+<li>CONCAT => 11 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Function fn_get_offhire_days_for_period total estimated cost: 8.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Function fn_get_voy_days_for_period total estimated cost: 8.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Function fn_get_offhire_days_fix_period total estimated cost: 8.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+</ul>
+<li>Function fn_arrdatetime total estimated cost: 7.8</li>
+<ul>
+<li>CONCAT => 38 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_get_voy_end_date total estimated cost: 7.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SIZE => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Function fn_get_voy_start_date total estimated cost: 7.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>SIZE => 1</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+</ul>
+<li>Function fn_get_prev_voyage total estimated cost: 7.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Function calc_charterhire total estimated cost: 6</li>
+<ul>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function fn_splitval total estimated cost: 4.2</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_challocation_revenue_days total estimated cost: 4</li>
+<ul>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function prev_period_start_date total estimated cost: 3.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function prev_period_end_date total estimated cost: 3.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function curr_billing_period_date total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function calc_prorate_value total estimated cost: 3.1</li>
+<ul>
+<li>TEST => 2</li>
+<li>CONCAT => 1 (cost: 0.1)</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function date_in_curr_billing_period total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function calc_in_port_consumption total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_allocation_revenue_days total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_get_noon_val_name total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function next_billing_date total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_voyage_revenue_days total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_get_noon_val total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function cms_incrementidwithrollover7 total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_check_voyactqty total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function cms_incrementwithrollover4 total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function calc_prorate total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_get_vr_rev_amount total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function fn_periodic_allocation_check total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+</ul></details>
+<h2>Details of cost assessment per procedure</h2>
+<details><summary>Show</summary><ul>
+<li>Procedure offhire_days_calculation total estimated cost: 108</li>
+<ul>
+<li>CONCAT => 199 (cost: 0.1)</li>
+<li>SIZE => 85</li>
+<li>TEST => 2</li>
+<li>TO_CHAR => 1 (cost: 0.1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure offhire_days_calculation_1 total estimated cost: 108</li>
+<ul>
+<li>CONCAT => 199 (cost: 0.1)</li>
+<li>SIZE => 85</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>TO_CHAR => 1 (cost: 0.1)</li>
+</ul>
+<li>Procedure offhire_days_calculation_temp total estimated cost: 108</li>
+<ul>
+<li>CONCAT => 199 (cost: 0.1)</li>
+<li>SIZE => 85</li>
+<li>TEST => 2</li>
+<li>TO_CHAR => 1 (cost: 0.1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure voyage_revenue_vc_rep total estimated cost: 101.1</li>
+<ul>
+<li>SIZE => 99</li>
+<li>TEST => 2</li>
+<li>CONCAT => 1 (cost: 0.1)</li>
+</ul>
+<li>Procedure offhire_days_calc_svr total estimated cost: 87.4</li>
+<ul>
+<li>CONCAT => 193 (cost: 0.1)</li>
+<li>SIZE => 66</li>
+<li>TEST => 2</li>
+<li>TO_CHAR => 1 (cost: 0.1)</li>
+</ul>
+<li>Procedure lightering_periodic_billing_oc total estimated cost: 79.3</li>
+<ul>
+<li>CONCAT => 203 (cost: 0.1)</li>
+<li>SIZE => 54</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>GOTO => 1 (cost: 2)</li>
+</ul>
+<li>Procedure lightering_periodic_billing_nc total estimated cost: 73.9</li>
+<ul>
+<li>CONCAT => 189 (cost: 0.1)</li>
+<li>SIZE => 50</li>
+<li>TEST => 2</li>
+<li>GOTO => 1 (cost: 2)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_charterer_status_calc total estimated cost: 67</li>
+<ul>
+<li>CONCAT => 280 (cost: 0.1)</li>
+<li>SIZE => 33</li>
+<li>TEST => 2</li>
+<li>CURSOR => 1 (cost: 1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>ROWCOUNT => 1 (cost: 1)</li>
+<li>ISOPEN => 1 (cost: 1)</li>
+</ul>
+<li>Procedure port_expense_report total estimated cost: 65.4</li>
+<ul>
+<li>SIZE => 28</li>
+<li>ROWNUM => 10 (cost: 1)</li>
+<li>BULK COLLECT => 5 (cost: 5)</li>
+<li>CONCAT => 4 (cost: 0.1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure port_expense_report_28_apr_13 total estimated cost: 63.4</li>
+<ul>
+<li>SIZE => 26</li>
+<li>ROWNUM => 10 (cost: 1)</li>
+<li>BULK COLLECT => 5 (cost: 5)</li>
+<li>CONCAT => 4 (cost: 0.1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_bunker_report total estimated cost: 56</li>
+<ul>
+<li>SIZE => 54</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_vr_monthly_tce total estimated cost: 52.5</li>
+<ul>
+<li>CONCAT => 240 (cost: 0.1)</li>
+<li>SIZE => 22</li>
+<li>TO_CHAR => 15 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>Procedure lightering_perorder_billing total estimated cost: 48.2</li>
+<ul>
+<li>SIZE => 43</li>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>CURSOR => 1 (cost: 1)</li>
+</ul>
+<li>Procedure lightering_perorder_billing_t total estimated cost: 48.2</li>
+<ul>
+<li>SIZE => 43</li>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>CURSOR => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_calc_tc_revenue total estimated cost: 46.6</li>
+<ul>
+<li>CONCAT => 126 (cost: 0.1)</li>
+<li>SIZE => 30</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>CURSOR => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_vr_bunker_exp_estimates total estimated cost: 45.7</li>
+<ul>
+<li>SIZE => 40</li>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>Group_ID => 1</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_vr_voyage_rev_estimates total estimated cost: 43.7</li>
+<ul>
+<li>SIZE => 38</li>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>Procedure pro_enright_ship_days total estimated cost: 43.4</li>
+<ul>
+<li>CONCAT => 84 (cost: 0.1)</li>
+<li>SIZE => 32</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_calc_revenue_sv total estimated cost: 36.8</li>
+<ul>
+<li>SIZE => 33</li>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_calc_revenue total estimated cost: 35.8</li>
+<ul>
+<li>SIZE => 32</li>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_vr_voyage_exp_estimates total estimated cost: 35.7</li>
+<ul>
+<li>SIZE => 30</li>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>Procedure proc_vr_port_exp_estimates total estimated cost: 35.7</li>
+<ul>
+<li>SIZE => 30</li>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+<li>Group_ID => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_performance_consumption total estimated cost: 34.7</li>
+<ul>
+<li>CONCAT => 127 (cost: 0.1)</li>
+<li>SIZE => 15</li>
+<li>TEST => 2</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure lightering_lumpsum_billing total estimated cost: 32.1</li>
+<ul>
+<li>SIZE => 25</li>
+<li>CONCAT => 21 (cost: 0.1)</li>
+<li>CURSOR => 2 (cost: 1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_va_post_process_incr total estimated cost: 28</li>
+<ul>
+<li>CONCAT => 30 (cost: 0.1)</li>
+<li>SIZE => 21</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>Procedure all_receivable_data total estimated cost: 27.2</li>
+<ul>
+<li>SIZE => 23</li>
+<li>TO_CHAR => 22 (cost: 0.1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure port_voyage_expense_rep total estimated cost: 24</li>
+<ul>
+<li>SIZE => 6</li>
+<li>BULK COLLECT => 3 (cost: 5)</li>
+<li>TEST => 2</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>Procedure proc_va_grp_earnings total estimated cost: 22.6</li>
+<ul>
+<li>CONCAT => 130 (cost: 0.1)</li>
+<li>TO_CHAR => 16 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_lightering_by_vessel total estimated cost: 22.1</li>
+<ul>
+<li>SIZE => 18</li>
+<li>CONCAT => 11 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_kcc_voyage_report total estimated cost: 21.9</li>
+<ul>
+<li>SIZE => 18</li>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_rtk_scac_code_list_report total estimated cost: 21.8</li>
+<ul>
+<li>SIZE => 18</li>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure lightering_pervoyage_billing total estimated cost: 21.2</li>
+<ul>
+<li>SIZE => 16</li>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>CURSOR => 1 (cost: 1)</li>
+</ul>
+<li>Procedure change_bill_freq total estimated cost: 21</li>
+<ul>
+<li>GOTO => 6 (cost: 2)</li>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+<li>CURSOR => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_pop_ac_accrual_voyages total estimated cost: 19.4</li>
+<ul>
+<li>CONCAT => 44 (cost: 0.1)</li>
+<li>SIZE => 9</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+</ul>
+<li>Procedure pro_tc_in_voy_exp_estimates total estimated cost: 18.9</li>
+<ul>
+<li>SIZE => 11</li>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>GOTO => 2 (cost: 2)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_pop_vr_voy_earning_dtls total estimated cost: 18.3</li>
+<ul>
+<li>SIZE => 13</li>
+<li>CONCAT => 11 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>TO_CHAR => 2 (cost: 0.1)</li>
+<li>Group_ID => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_voyage_analysis_wrapper total estimated cost: 18.2</li>
+<ul>
+<li>CONCAT => 22 (cost: 0.1)</li>
+<li>SIZE => 12</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 2 (cost: 1)</li>
+</ul>
+<li>Procedure proc_charterhire_allocation total estimated cost: 18</li>
+<ul>
+<li>CONCAT => 90 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>CURSOR => 2 (cost: 1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure pro_rtk_port_cost_report total estimated cost: 17.9</li>
+<ul>
+<li>SIZE => 14</li>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_acct_bunker_consumption total estimated cost: 17.9</li>
+<ul>
+<li>SIZE => 14</li>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_steward_report total estimated cost: 17.8</li>
+<ul>
+<li>CONCAT => 18 (cost: 0.1)</li>
+<li>SIZE => 13</li>
+<li>TEST => 2</li>
+<li>MERGE => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure populate_ac_gl_entry_periods total estimated cost: 16.8</li>
+<ul>
+<li>SIZE => 10</li>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_tc_offhire_dtls total estimated cost: 16.4</li>
+<ul>
+<li>SIZE => 14</li>
+<li>CONCAT => 4 (cost: 0.1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_calc_port_expense total estimated cost: 15.9</li>
+<ul>
+<li>SIZE => 10</li>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>ROWNUM => 2 (cost: 1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_vr_voyage_tce total estimated cost: 15.4</li>
+<ul>
+<li>CONCAT => 64 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure update_calc_itin_bunkers total estimated cost: 15.2</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>SIZE => 10</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 2 (cost: 1)</li>
+</ul>
+<li>Procedure proc_generate_revenue_accr total estimated cost: 14.8</li>
+<ul>
+<li>SIZE => 11</li>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>TO_CHAR => 1 (cost: 0.1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_va_post_process total estimated cost: 13.6</li>
+<ul>
+<li>SIZE => 9</li>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>Procedure del_cascade_proc total estimated cost: 13.3</li>
+<ul>
+<li>CONCAT => 33 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>SQLCODE => 2 (cost: 1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure pro_work_boat_exp_report total estimated cost: 12.8</li>
+<ul>
+<li>SIZE => 9</li>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_generate_port_expense total estimated cost: 12.7</li>
+<ul>
+<li>SIZE => 9</li>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_upd_vr_act_earnings total estimated cost: 12.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>DBMS_ => 1 (cost: 3)</li>
+</ul>
+<li>Procedure va_update_accounting_periods total estimated cost: 11.9</li>
+<ul>
+<li>CONCAT => 29 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>LAST_DAY => 2 (cost: 1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_generate_bunker_expense total estimated cost: 11.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>ROWNUM => 3 (cost: 1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_yearly_forecast total estimated cost: 11.2</li>
+<ul>
+<li>CONCAT => 42 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_rtk_workboat_sche_report total estimated cost: 10.8</li>
+<ul>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>SIZE => 7</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_charterhire_ship_period total estimated cost: 10.5</li>
+<ul>
+<li>CONCAT => 35 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>CURSOR => 2 (cost: 1)</li>
+</ul>
+<li>Procedure proc_bunker_expense_wrapper total estimated cost: 10.4</li>
+<ul>
+<li>CONCAT => 14 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>SQLCODE => 2 (cost: 1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_generate_voyage_expense total estimated cost: 9.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_calc_voyage_expense total estimated cost: 9.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+<li>Group_ID => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_voyagehome_dtls total estimated cost: 9.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_profit_projection_report total estimated cost: 9.2</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_bunkerexpense_ship_period total estimated cost: 9.2</li>
+<ul>
+<li>CONCAT => 32 (cost: 0.1)</li>
+<li>CURSOR => 2 (cost: 1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure pro_on_time_performance total estimated cost: 9</li>
+<ul>
+<li>CONCAT => 20 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_voyage_revenue_wrapper total estimated cost: 8.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_tc_in_opa_exp_estimate total estimated cost: 8.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_mr_positions_info_chops total estimated cost: 8.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_bunker_purchase_report total estimated cost: 8.2</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_acct_shipwise_income total estimated cost: 8.2</li>
+<ul>
+<li>CONCAT => 21 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>TRUNC => 1 (cost: 0.1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_acct_port_advanced total estimated cost: 8.2</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_period_forecast total estimated cost: 8</li>
+<ul>
+<li>CONCAT => 20 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_houstan_profit_projection total estimated cost: 7.7</li>
+<ul>
+<li>CONCAT => 17 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_voyage_expense_wrapper total estimated cost: 7.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_charterhire_accruals_ship total estimated cost: 7.6</li>
+<ul>
+<li>CONCAT => 16 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>CURSOR => 2 (cost: 1)</li>
+<li>SIZE => 2</li>
+</ul>
+<li>Procedure pro_new_inv_adjustment total estimated cost: 7.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure migrate_market_fixture_records total estimated cost: 7.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure refresh_capacity_days total estimated cost: 7.4</li>
+<ul>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TO_CHAR => 4 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+<li>TRUNC => 2 (cost: 0.1)</li>
+</ul>
+<li>Procedure pro_acctlist_tcin_report total estimated cost: 7.4</li>
+<ul>
+<li>CONCAT => 14 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_chops_issue_analysis total estimated cost: 7.3</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+<li>CURSOR => 1 (cost: 1)</li>
+<li>TO_CHAR => 1 (cost: 0.1)</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_charterer_analysis total estimated cost: 7.1</li>
+<ul>
+<li>CONCAT => 11 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_vessel_contributions total estimated cost: 7.1</li>
+<ul>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TO_CHAR => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_bunkerexpense_allocation total estimated cost: 7</li>
+<ul>
+<li>SIZE => 3</li>
+<li>CURSOR => 2 (cost: 1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_bunker_report_new total estimated cost: 7</li>
+<ul>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure pro_pen_exp_est_report total estimated cost: 7</li>
+<ul>
+<li>CONCAT => 10 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_port_expense_wrapper total estimated cost: 6.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_mr_positions_info total estimated cost: 6.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_voyage_analysis total estimated cost: 6.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_terminal_info total estimated cost: 6.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_broker_analysis total estimated cost: 6.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure get_in_port_cons total estimated cost: 6.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_claim_exceptionsrpt total estimated cost: 6.2</li>
+<ul>
+<li>TO_CHAR => 8 (cost: 0.1)</li>
+<li>CONCAT => 4 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_manage_closed_voy_missing total estimated cost: 6</li>
+<ul>
+<li>CONCAT => 10 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_voyage_results total estimated cost: 6</li>
+<ul>
+<li>CONCAT => 10 (cost: 0.1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_voyage_results_v1 total estimated cost: 5.8</li>
+<ul>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_monthend_accrual_wrapper total estimated cost: 5.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_get_rev_days_for_period total estimated cost: 5.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_tc_in_charter_hire_exp_est total estimated cost: 5.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_post_allocation total estimated cost: 5.2</li>
+<ul>
+<li>CONCAT => 22 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Procedure bunkering_data_proc total estimated cost: 5</li>
+<ul>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure pro_opa_calls_report total estimated cost: 5</li>
+<ul>
+<li>CONCAT => 10 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_non_voyage_rev_accruals total estimated cost: 5</li>
+<ul>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure lightering_periodic_billing total estimated cost: 4.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Procedure pro_current_voyages_tce total estimated cost: 4.8</li>
+<ul>
+<li>CONCAT => 8 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_accrual_wrapper total estimated cost: 4.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure pro_port_register_report total estimated cost: 4.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+<li>SQLCODE => 1 (cost: 1)</li>
+</ul>
+<li>Procedure proc_charterhire_accruals total estimated cost: 4</li>
+<ul>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure pro_calc_charterhire total estimated cost: 4</li>
+<ul>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure proc_bunkerlube_accruals total estimated cost: 4</li>
+<ul>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Procedure port_expense_report_wrapper total estimated cost: 3.5</li>
+<ul>
+<li>CONCAT => 2 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>TO_CHAR => 2 (cost: 0.1)</li>
+<li>SIZE => 1</li>
+<li>TRUNC => 1 (cost: 0.1)</li>
+</ul>
+<li>Procedure voyage_expense_report_wrapper total estimated cost: 3.5</li>
+<ul>
+<li>CONCAT => 2 (cost: 0.1)</li>
+<li>TO_CHAR => 2 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>TRUNC => 1 (cost: 0.1)</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Procedure pro_ac_gl_entries_rpt total estimated cost: 3.4</li>
+<ul>
+<li>CONCAT => 4 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Procedure osg_table_row_count_after total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Procedure duplicate_records total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Procedure proc_check_voyactqty total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Procedure open_voy_test total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+</ul></details>
+<h2>Details of cost assessment per package function</h2>
+<details><summary>Show</summary><ul>
+<li>Function vr_bunker_exp_est_pkg.update_bunker_fuel_grade_data total estimated cost: 41.2</li>
+<ul>
+<li>CONCAT => 72 (cost: 0.1)</li>
+<li>SIZE => 32</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function tap_chops_pkg.prc_send_mail_inv_dtls total estimated cost: 40.5</li>
+<ul>
+<li>DBMS_OUTPUT.put => 30 (cost: 1)</li>
+<li>CONCAT => 15 (cost: 0.1)</li>
+<li>TO_CHAR => 10 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function tap_chops_pkg.prc_send_html_mail_inv_dtls total estimated cost: 20.6</li>
+<ul>
+<li>CONCAT => 83 (cost: 0.1)</li>
+<li>TO_CHAR => 13 (cost: 0.1)</li>
+<li>SIZE => 9</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function tap_chops_pkg.prc_validate_invoice_record total estimated cost: 16.6</li>
+<ul>
+<li>CONCAT => 66 (cost: 0.1)</li>
+<li>SIZE => 8</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.proc_calculate_price total estimated cost: 13.9</li>
+<ul>
+<li>SIZE => 11</li>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.create_bunker_exp_est_data total estimated cost: 11.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>ROWNUM => 3 (cost: 1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function va_bunker_accrual_pkg.create_bunker_accrual_data total estimated cost: 11.1</li>
+<ul>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+<li>CONCAT => 1 (cost: 0.1)</li>
+<li>GOTO => 1 (cost: 2)</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.update_bunker_port_data total estimated cost: 10.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>SIZE => 6</li>
+<li>TEST => 2</li>
+<li>GOTO => 1 (cost: 2)</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.populate_bunker_exp_posted total estimated cost: 10.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>ROWNUM => 3 (cost: 1)</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.bunker_expense_estimation total estimated cost: 10.7</li>
+<ul>
+<li>CONCAT => 27 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+<li>ROWNUM => 1 (cost: 1)</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.calc_consumption_actuals total estimated cost: 9.7</li>
+<ul>
+<li>CONCAT => 27 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_bunker_consumption_expense total estimated cost: 9.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>OUTER JOIN => 3 (cost: 2)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.populate_direct_entries total estimated cost: 8.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>ROWNUM => 3 (cost: 1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function tap_chops_pkg.fn_validate_invoice_no total estimated cost: 8.7</li>
+<ul>
+<li>CONCAT => 37 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function tap_chops_pkg.prc_tap_chops_inbound total estimated cost: 8.3</li>
+<ul>
+<li>CONCAT => 23 (cost: 0.1)</li>
+<li>SIZE => 4</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.proc_calc_fuel_consumption total estimated cost: 7.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.update_actual_data_parta total estimated cost: 7.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>SIZE => 5</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.proc_update_consumption total estimated cost: 6.7</li>
+<ul>
+<li>CONCAT => 27 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.populate_purshases_layers total estimated cost: 5.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.set_steaming_consumption total estimated cost: 5.8</li>
+<ul>
+<li>CONCAT => 18 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_actual_redelivery total estimated cost: 5.5</li>
+<ul>
+<li>CONCAT => 5 (cost: 0.1)</li>
+<li>SIZE => 3</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_voyage_close total estimated cost: 5</li>
+<ul>
+<li>CONCAT => 20 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.set_port_n_idle_consumption total estimated cost: 4.8</li>
+<ul>
+<li>CONCAT => 18 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function pro_claim_balances_p.pro_claim_balances_v1 total estimated cost: 4.6</li>
+<ul>
+<li>CONCAT => 16 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function pro_claim_transactions.pro_claim_transactions_v1 total estimated cost: 4.6</li>
+<ul>
+<li>CONCAT => 16 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_overtime_revenue total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_voyage_close_warnings total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 13 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_freight_revenue total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_voyage_close_validation total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 13 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_tc_revenue total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_laytime_revenue1 total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_misc_revenue total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function voyage_close_pkg.prc_periodic_revenue total estimated cost: 4.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+</ul>
+<li>Function tap_chops_pkg.fn_validate_key_position total estimated cost: 4.2</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_update_send_mail_inv_dtls total estimated cost: 4</li>
+<ul>
+<li>CONCAT => 10 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_tap_chops_outbound total estimated cost: 4</li>
+<ul>
+<li>CONCAT => 10 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_validate_voyage_no total estimated cost: 4</li>
+<ul>
+<li>CONCAT => 10 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_initialize total estimated cost: 4</li>
+<ul>
+<li>SIZE => 2</li>
+<li>TEST => 2</li>
+<li>NOTFOUND => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.populate_bunkerdetails_tc total estimated cost: 3.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.proc_primary_fuel total estimated cost: 3.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.calc_consumption_estimates total estimated cost: 3.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.get_last_leg_information total estimated cost: 3.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.create_bunker_exp total estimated cost: 3.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.populate_bunker_exp_comp_voy total estimated cost: 3.9</li>
+<ul>
+<li>CONCAT => 9 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_validate_supplier_id total estimated cost: 3.7</li>
+<ul>
+<li>CONCAT => 7 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_validate_ship_id total estimated cost: 3.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_get_currency_rate total estimated cost: 3.4</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>TRUNC => 1 (cost: 0.1)</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_validate_currency_code total estimated cost: 3.4</li>
+<ul>
+<li>CONCAT => 4 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_port_expense_invoice total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_port_expense_disbursements total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_port_advance_invoice total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_port_expense_invoices total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_charter_hire_invoice total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_bunker_pur_invoice total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_actual_redelivery_dates total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_voy_expense_invoices total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function va_bunker_accrual_pkg.get_last_leg_information total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_broker_comm_invoice total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_append_error_message total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_laytime_revenue2 total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_opa_invoice total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_port_expense_advances total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.prc_voy_expense_invoice total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_port_expense_estimates total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_get_invoice_id total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_bunker_purchase_invoices total estimated cost: 3.3</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_warn_postexp_advance total estimated cost: 3.2</li>
+<ul>
+<li>CONCAT => 2 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_warn_othvoyestimates total estimated cost: 3.2</li>
+<ul>
+<li>CONCAT => 2 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_warn_opa total estimated cost: 3.2</li>
+<ul>
+<li>CONCAT => 2 (cost: 0.1)</li>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function voyage_close_pkg.prc_warn_postexp_proforma total estimated cost: 3.2</li>
+<ul>
+<li>TEST => 2</li>
+<li>CONCAT => 2 (cost: 0.1)</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function vr_bunker_exp_est_pkg.write_process_exceptions total estimated cost: 3.1</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+<li>CONCAT => 1 (cost: 0.1)</li>
+</ul>
+<li>Function tap_chops_pkg.fn_get_token total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_get_company_id total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_get_chops_invoice_table total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function va_bunker_accrual_pkg.whether_ballast_or_laden total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_validate_inv_type_id total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Function tap_chops_pkg.fn_get_proc_name total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+</ul></details>
+<h2>Details of cost assessment per trigger</h2>
+<details><summary>Show</summary><ul>
+<li>Trigger ar_items_authorize_stat total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger ar_items_authorize_row total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger ma_users_dup_pwd_aft total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger ma_sbu_fleet_setup_cleanup_tr total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger updt_ops_estimates_to_offhire total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger voyage_results_trigger total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger ac_port_expense_advances_trgr total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger ma_users_dup_password total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger op_voyexp_ops_estimates_trgr total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger ac_portexp_adv_detls_trgr total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger open_tce_month_year_trg total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger op_portexp_ops_estimates_trgr total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger ma_ship_oth_cons_tr total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger va_capacity_days_tr total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+<li>Trigger updt_aritms_status_to_offhire total estimated cost: 3</li>
+<ul>
+<li>TEST => 2</li>
+<li>SIZE => 1</li>
+</ul>
+</ul></details>
+<h2>Details of cost assessment per view</h2>
+<details><summary>Show</summary><ul>
+<li>View vr_voyage_earning_dtls_jds total estimated cost: 4</li>
+<ul>
+<li>TABLE => 1 (cost: 2)</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>View vr_act_earning_dtls_others total estimated cost: 2.4</li>
+<ul>
+<li>ADD_MONTHS => 4 (cost: 0.1)</li>
+<li>Group_ID => 1</li>
+</ul>
+<li>View op_noon_position_details_vw total estimated cost: 2.2</li>
+<ul>
+<li>CONCAT => 12 (cost: 0.1)</li>
+</ul>
+<li>View op_noon_pos_cons_by_fuelgrd_vw total estimated cost: 1.6</li>
+<ul>
+<li>CONCAT => 6 (cost: 0.1)</li>
+</ul>
+<li>View vw_ac_mnthly_offhire_pcnt total estimated cost: 1.4</li>
+<ul>
+<li>CONCAT => 3 (cost: 0.1)</li>
+<li>TO_CHAR => 1 (cost: 0.1)</li>
+</ul>
+<li>View va_voyage_list total estimated cost: 1.3</li>
+<ul>
+<li>TRUNC => 2 (cost: 0.1)</li>
+<li>CONCAT => 1 (cost: 0.1)</li>
+</ul>
+<li>View va_tc_voyage_list total estimated cost: 1.2</li>
+<ul>
+<li>TRUNC => 2 (cost: 0.1)</li>
+</ul>
+<li>View vr_vc_voyage_list total estimated cost: 1.2</li>
+<ul>
+<li>TRUNC => 1 (cost: 0.1)</li>
+<li>CONCAT => 1 (cost: 0.1)</li>
+</ul>
+<li>View vr_tc_voyage_list total estimated cost: 1.1</li>
+<ul>
+<li>TRUNC => 1 (cost: 0.1)</li>
+</ul>
+<li>View va_voy_list total estimated cost: 1.1</li>
+<ul>
+<li>CONCAT => 1 (cost: 0.1)</li>
+</ul>
+<li>View va_voyage_beg_end_dates total estimated cost: 1.1</li>
+<ul>
+<li>CONCAT => 1 (cost: 0.1)</li>
+</ul>
+</ul></details>
+
+<div id="footer">
+Generated by <a href="http://ora2pg.darold.net/">Ora2Pg v25.0</a>
+</div>
+</body>
+</html>
